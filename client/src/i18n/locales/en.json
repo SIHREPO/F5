@@ -1,0 +1,171 @@
+{
+  "app": {
+    "title": "Swatch Janta",
+    "tagline": "Report civic issues and help build a better community"
+  },
+  "auth": {
+    "welcome": "Welcome to Swatch Janta",
+    "loginAsCitizen": "Login as Citizen",
+    "loginAsAuthority": "Login as Authority",
+    "citizenDescription": "Report issues in your community",
+    "authorityDescription": "Manage and resolve reported issues",
+    "secureAuth": "Secure Authentication",
+    "chooseRole": "Your data is protected with secure authentication. Choose your role to get started.",
+    "loggedOutRetrying": "You are logged out. Logging in again..."
+  },
+  "navigation": {
+    "home": "Home",
+    "report": "Report",
+    "manage": "Manage",
+    "profile": "Profile",
+    "manageReports": "Manage Reports"
+  },
+  "home": {
+    "welcome": "Welcome, {{name}}",
+    "citizenPortal": "Citizen Portal",
+    "authorityPortal": "Authority Portal",
+    "recentReports": "Recent Reports",
+    "newReport": "New Report",
+    "viewAllReports": "View All Reports",
+    "manageReports": "Manage Reports",
+    "viewAnalytics": "View Analytics",
+    "quickActions": "Quick Actions"
+  },
+  "reports": {
+    "dashboard": "Your Reports Dashboard",
+    "totalReports": "Total Reports",
+    "resolved": "Resolved",
+    "pending": "Pending",
+    "inProgress": "In Progress",
+    "status": "Status",
+    "category": "Category",
+    "allStatuses": "All Statuses",
+    "allCategories": "All Categories",
+    "clearFilters": "Clear All Filters",
+    "searchReports": "Search reports...",
+    "noReports": "No reports yet",
+    "startReporting": "Start by reporting your first civic issue",
+    "yourReports": "All Your Reports",
+    "reportHistory": "Your report history",
+    "overview": "Reports Overview",
+    "allReports": "All Reports",
+    "reportDetails": "Report Details",
+    "reportId": "Report ID",
+    "description": "Description",
+    "location": "Location",
+    "reportedOn": "Reported On",
+    "lastUpdated": "Last Updated",
+    "photoEvidence": "Photo Evidence",
+    "reportEvidence": "Report evidence",
+    "basicInformation": "Basic Information",
+    "locationInformation": "Location Information",
+    "address": "Address",
+    "addressNotProvided": "Address not provided",
+    "coordinates": "Coordinates",
+    "evidencePhoto": "Evidence Photo",
+    "updateStatus": "Update Status",
+    "searchPlaceholder": "Search reports by ID, category, location..."
+  },
+  "reportForm": {
+    "selectCategory": "Select Problem Category",
+    "addPhoto": "Add Photo Evidence",
+    "takePhoto": "Take Photo",
+    "chooseGallery": "Choose from Gallery",
+    "retake": "Retake",
+    "continue": "Continue →",
+    "submitReport": "Submit Report",
+    "additionalDescription": "Additional Description (Optional)",
+    "descriptionPlaceholder": "Provide any additional details about the issue...",
+    "selectLocation": "Select Location",
+    "locationGuidelines": "Location Guidelines",
+    "locationHelp": "Accurate location helps authorities respond faster. Make sure you're at the exact location of the issue when capturing coordinates.",
+    "photoHelp": "Take a clear photo of the issue to help authorities understand the problem better",
+    "reportingGuidelines": "Reporting Guidelines",
+    "selectCategoryHelp": "Select the category that best describes your issue. You'll be able to provide more details in the next steps.",
+    "issue": "Issue",
+    "selectedCategory": "Selected category",
+    "reportAssignedId": "Your report has been assigned ID",
+    "submitError": "Failed to submit report. Please try again.",
+    "issuePhotoAlt": "Issue photo"
+  },
+  "location": {
+    "useCurrentLocation": "Use Current Location",
+    "gettingLocation": "Getting Location...",
+    "locationCaptured": "Location Captured",
+    "pleaseWait": "Please wait",
+    "tapToUpdate": "Tap to update",
+    "tapForCoordinates": "Tap to get your exact coordinates",
+    "fetchingAddress": "Fetching address...",
+    "getLocationFailed": "Failed to get location",
+    "mapWillLoad": "Map will load here",
+    "locationColon": "Location:",
+    "latitude": "Lat",
+    "longitude": "Lng"
+  },
+  "categories": {
+    "drainage": "Drainage",
+    "pothole": "Pothole",
+    "wire": "Wire",
+    "garbage": "Garbage",
+    "drainageDesc": "Water clogging, sewage issues",
+    "potholeDesc": "Road damage, broken pavement",
+    "wireDesc": "Exposed electrical wires",
+    "garbageDesc": "Waste accumulation, litter"
+  },
+  "status": {
+    "pending": "Pending",
+    "in_progress": "In Progress", 
+    "resolved": "Resolved",
+    "rejected": "Rejected"
+  },
+  "common": {
+    "processing": "Processing...",
+    "close": "Close",
+    "back": "Back",
+    "filters": "Filters",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "download": "Download",
+    "logout": "Logout",
+    "notAvailable": "N/A"
+  },
+  "errors": {
+    "pageNotFound": "404 Page Not Found",
+    "pageNotFoundDescription": "Did you forget to add the page to the router?",
+    "unauthorized": "Unauthorized",
+    "submissionFailed": "Submission Failed",
+    "featureComingSoon": "Feature Coming Soon",
+    "getLocationFailed": "Failed to get location",
+    "accessDenied": "Access Denied",
+    "authorityAccessRequired": "You need authority access to view this page."
+  },
+  "success": {
+    "reportSubmitted": "Report Submitted Successfully!",
+    "reportSubmittedWithId": "Your report has been successfully submitted! Report ID: #{{id}}"
+  },
+  "chatbot": {
+    "title": "AI Assistant",
+    "greeting": "Hello! I'm your AI assistant for Swatch Janta. I can help you with questions about reporting civic issues, using the app, or general inquiries. How can I help you today?",
+    "placeholder": "Ask me anything...",
+    "errorMessage": "Sorry, I'm having trouble responding right now. Please try again.",
+    "technicalDifficulties": "I'm experiencing technical difficulties. Please try again later."
+  },
+  "language": {
+    "english": "English",
+    "hindi": "हिंदी",
+    "punjabi": "ਪੰਜਾਬੀ",
+    "selectLanguage": "Select Language"
+  },
+  "authority": {
+    "welcome": "Welcome",
+    "portal": "Authority Portal",
+    "quickActions": "Quick Actions",
+    "manageReports": "Manage Reports",
+    "viewAnalytics": "View Analytics",
+    "noReportsToManage": "No reports to manage",
+    "noReportsMessage": "Citizens haven't reported any issues yet",
+    "submittedDate": "Submitted Date"
+  }
+}
